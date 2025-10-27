@@ -11,6 +11,13 @@ public class Main {
         System.out.println("cats - " + cats);
         System.out.println("paper - " + paper);
 
+        dogs = dogs + 4;
+        System.out.println("dogs - " + dogs);
+        cats = cats + 4;
+        System.out.println("cats - " + cats);
+        paper = paper +4;
+        System.out.println("paper - " + paper);
+
         dogs = dogs - 3.5;
         cats = cats - 1.6;
         paper = paper - 7639;
